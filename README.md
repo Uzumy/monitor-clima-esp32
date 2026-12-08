@@ -10,10 +10,16 @@ O portal também mostra os dados reais: temperatura agora, mínima e máxima do 
 
 > Funciona para qualquer município do Brasil. Os avisos vêm do INMET e a cidade é localizada pelo IBGE.
 
-<p align="center">
-  <img src="docs/portal.png" alt="Painel do portal: estado das luzes, temperatura agora, mínima e máxima, previsão hora a hora e avisos do INMET" width="380">
-  <br><sub>Painel do portal (http://monitorclima.local). Nome da rede, IP e cidade foram trocados por exemplos.</sub>
-</p>
+<table align="center"><tr>
+<td align="center" valign="top">
+  <img src="docs/montagem.jpg" alt="Caixa preta com os dois semáforos de LED montados lado a lado, um com o verde aceso e outro com o vermelho aceso" width="330">
+  <br><sub>Montagem em caixa, com os dois semáforos funcionando</sub>
+</td>
+<td align="center" valign="top">
+  <img src="docs/portal.png" alt="Painel do portal: estado das luzes, temperatura agora, mínima e máxima, previsão hora a hora e avisos do INMET" width="330">
+  <br><sub>Painel do portal (http://monitorclima.local).<br>Rede, IP e cidade trocados por exemplos.</sub>
+</td>
+</tr></table>
 
 ## O que cada luz significa
 
