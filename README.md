@@ -13,7 +13,7 @@ O portal também mostra os dados reais: temperatura agora, mínima e máxima do 
 <table align="center"><tr>
 <td align="center" valign="top">
   <img src="docs/montagem.jpg" alt="Caixa preta com os dois semáforos de LED montados lado a lado, um com o verde aceso e outro com o vermelho aceso" width="330">
-  <br><sub>Montagem em caixa, com os dois semáforos funcionando</sub>
+  <br><sub>Esquerda: módulo 2 (avisos do INMET), verde, sem avisos.<br>Direita: módulo 1 (previsão), vermelho, chuva prevista.</sub>
 </td>
 <td align="center" valign="top">
   <img src="docs/portal.png" alt="Painel do portal: estado das luzes, temperatura agora, mínima e máxima, previsão hora a hora e avisos do INMET" width="330">
