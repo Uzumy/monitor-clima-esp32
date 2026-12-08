@@ -10,6 +10,11 @@ O portal também mostra os dados reais: temperatura agora, mínima e máxima do 
 
 > Funciona para qualquer município do Brasil. Os avisos vêm do INMET e a cidade é localizada pelo IBGE.
 
+<p align="center">
+  <img src="docs/portal.png" alt="Painel do portal: estado das luzes, temperatura agora, mínima e máxima, previsão hora a hora e avisos do INMET" width="380">
+  <br><sub>Painel do portal (http://monitorclima.local). Nome da rede, IP e cidade foram trocados por exemplos.</sub>
+</p>
+
 ## O que cada luz significa
 
 ### Módulo 1: previsão (agora + próximas 3 horas)
