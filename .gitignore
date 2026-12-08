@@ -1,0 +1,8 @@
+# Senhas locais (Wi-Fi e atualização pelo Wi-Fi)
+segredos.h
+
+# Arquivos compilados (contêm as senhas embutidas)
+build/
+*.bin
+*.elf
+*.map
